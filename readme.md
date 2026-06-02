@@ -1,3 +1,5 @@
+This is not an officially supported Google product. This project is not eligible for the [Google Open Source Software Vulnerability Rewards Program](https://bughunters.google.com/open-source-security).
+
 ### Carbon Footprint
 Google Cloud operates the cleanest cloud in the industry in order to help customers achieve their own sustainability goals. With the newly available Carbon Footprint data, you can now accurately measure your gross carbon footprint and track the emissions profile of your cloud usage to improve your carbon footprint. Detailed calculation methodology is published so that reviewers and reporting teams can verify that their emissions data meets [GHG Protocol](https://ghgprotocol.org/).
 
@@ -6,7 +8,6 @@ Looker takes this available data to the next level, giving you powerful visual i
 * Initiate alerts based on substantial increases or shifts in service, project or regional impact.
 * Schedule deliveries of dashboards to your team so they can proactively manage and identify where opportunities for investigation exist.
 * Navigate directly from your dashboard to your console to make updates or changes to your projects and services used.
-
 
 ### Configure and manage your data export
 Carbon Footprint data is exported via the [BigQuery Data Transfer Service](https://cloud.google.com/bigquery-transfer/docs/introduction). The data will be exported to the BigQuery table of your choice on the schedule you specify. Each export will overwrite the entire table with the most recent data available. Each month's data is added to the export on the 15th day of the following month.
